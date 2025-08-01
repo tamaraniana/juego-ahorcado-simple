@@ -1,0 +1,2 @@
+1/8/2025 empezamos con este aventurado proyecto, el reto de crear una app que simule un clasico juego de ahocado
+sin embargo no es lo unico que tengo en mente, pero aqui comenzamos con la estructura basica  _Tamaraniana_Tamara Cantero
